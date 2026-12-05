@@ -109,6 +109,7 @@
 
     /* Publications */
     .pub { margin-bottom: 16px; break-inside: avoid; }
+    .keep { break-inside: avoid; }
     .pub .ttl { font-weight: 600; }
     .pub .meta { color: var(--muted); font-size: .92rem; }
     .pub .meta em { font-style: italic; }
@@ -157,14 +158,14 @@
       body::before { display: none; }
       .toolbar { display: none !important; }
       .page { max-width: none; margin: 0; border: none; border-radius: 0; box-shadow: none; padding: 0; }
-      body { font-size: 10.5pt; line-height: 1.45; }
+      body { font-size: 10pt; line-height: 1.4; }
       a { color: var(--accent); }
       h2, .cv-head, .links a, .what li::marker {
         -webkit-print-color-adjust: exact; print-color-adjust: exact;
       }
-      section { margin-top: 16pt; }
+      section { margin-top: 13pt; }
       .entry, .pub { margin-bottom: 9pt; }
-      @page { margin: 1.4cm 1.5cm; }
+      @page { margin: 1.3cm 1.5cm; }
     }
   </style>
 </head>
@@ -256,104 +257,11 @@
       </div>
     </section>
 
-    <section>
+    <section class="keep">
       <h2>Preprints</h2>
       <div class="pub">
         <p class="ttl">Competing routes back to firing shape population hyperexcitability and its selective suppression</p>
         <p class="meta">Kamaraj AK &amp; <strong class="me">Szuromi MP</strong> (2026). <em>bioRxiv</em>; not yet peer-reviewed. <a href="https://doi.org/10.64898/2026.11.09.765141" target="_blank" rel="noopener">doi:10.64898/2026.11.09.765141</a></p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Research Experience</h2>
-      <div class="entry">
-        <div class="when">2024 – Present</div>
-        <div class="what">
-          <h3>Ocker Lab — Boston University</h3>
-          <p class="org">Advisor: Dr. Gabriel Ocker</p>
-          <ul>
-            <li>Building a symbolic–numerical pipeline for automated Feynman-diagram evaluation in nonlinear stochastic differential equations, including a novel proof of a generic loop-diagram counting algorithm</li>
-            <li>Developing a statistical field theory for cell-type-specific stochastic spiking neural networks with correlated inputs</li>
-            <li>Modelling thalamo-cortical network development with spike-timing-dependent plasticity during critical periods for primary sensory cortices</li>
-            <li>Studying stochastic state transitions in spiking networks with spike resets</li>
-          </ul>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="when">2023 – Present</div>
-        <div class="what">
-          <h3>BRAIN Dynamics Lab — Johns Hopkins University</h3>
-          <p class="org">Advisors: Dr. Catherine Chu &amp; Dr. Mark Kramer</p>
-          <ul>
-            <li>Developing a machine-learning approach to detect hippocampal sharp-wave ripples in human stereo-EEG recordings</li>
-            <li>Studying the relation between hippocampal sharp-wave ripple activity and memory consolidation in humans</li>
-          </ul>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="when">2023 – Present</div>
-        <div class="what">
-          <h3>Independent Research</h3>
-          <ul>
-            <li>Developing low-dimensional neural mass models as practical analytic tools for studying multi-state nonlinear systems, with application to epilepsy and neural dysfunction</li>
-          </ul>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="when">2024</div>
-        <div class="what">
-          <h3>Han Lab — Boston University</h3>
-          <p class="org">Advisor: Dr. Xue Han</p>
-          <ul>
-            <li>Developed an improved action-potential detector for in-vivo voltage-imaging datasets</li>
-          </ul>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="when">2020 – 2023</div>
-        <div class="what">
-          <h3>Stacey Lab — University of Michigan</h3>
-          <p class="org">Advisor: Dr. William Stacey</p>
-          <ul>
-            <li>Developed theoretical understanding of inconsistent efficacy of stimulatory treatments in epilepsy</li>
-            <li>Developed a model of seizure dynamics to understand E/I imbalance at seizure onset</li>
-          </ul>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="when">2019 – 2020</div>
-        <div class="what">
-          <h3>Levin Lab — University of Michigan</h3>
-          <p class="org">Advisor: Dr. Daniel Levin</p>
-          <ul>
-            <li>Determined properties of photomultiplier tubes for use in particle detectors</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Skills</h2>
-      <div class="skills">
-        <div>
-          <h3>Mathematical</h3>
-          <dl>
-            <dt>Neural models</dt><dd>Stochastic spiking networks, neural mass models, Epileptor/dynamotype seizure models, synaptic plasticity (STDP, behavioral-timescale plasticity)</dd>
-            <dt>Nonlinear dynamics</dt><dd>Bifurcation theory, timescale separation, coarse-graining</dd>
-            <dt>Stochastic dynamics</dt><dd>SDEs, point processes, statistical field theory (path-integral methods)</dd>
-            <dt>Pure math</dt><dd>Graph theory, real analysis, functional analysis, probability theory, stochastic calculus</dd>
-            <dt>Statistics &amp; data</dt><dd>Time-series analysis, spectral estimation, GLMs, HMMs</dd>
-          </dl>
-        </div>
-        <div>
-          <h3>Computational</h3>
-          <dl>
-            <dt>Programming</dt><dd>Python, MATLAB, Mathematica, LaTeX, Linux/Unix</dd>
-            <dt>Libraries</dt><dd>NumPy, SciPy, SymPy, Matplotlib, PyTorch</dd>
-            <dt>Packages</dt><dd>NEST, bdtoolbox, MatCont, FOOOF, CERN ROOT</dd>
-            <dt>AI tools</dt><dd>Agentic software development, multi-agent orchestration</dd>
-          </dl>
-        </div>
       </div>
     </section>
 
@@ -385,6 +293,110 @@
         <div class="what">
           <h3>Optimization of Ictal Aborting Stimulation</h3>
           <p class="org">Invited talk · University of Michigan Neural Networks Journal Club</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="keep">
+      <h2>Software</h2>
+      <div class="pub">
+        <p class="ttl">Daedalus: automated Feynman-diagram evaluation for stochastic dynamics</p>
+        <p class="meta">Open-source Python/SageMath package that computes stationary statistics (mean field, multi-point cumulants and loop corrections) of nonlinear stochastic differential equations from their MSR–JD field theory. <a href="https://github.com/mszuromi/daedalus" target="_blank" rel="noopener">github.com/mszuromi/daedalus</a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research Experience</h2>
+      <div class="entry">
+        <div class="when">2024 – Present</div>
+        <div class="what">
+          <h3>Ocker Lab — Boston University</h3>
+          <p class="org">Advisor: Dr. Gabriel Ocker</p>
+          <ul>
+            <li>Developing Daedalus, an open-source symbolic–numerical package that automates Feynman-diagram evaluation for nonlinear stochastic differential equations</li>
+            <li>Developed a novel proof of a generic loop-diagram counting algorithm</li>
+            <li>Developing a statistical field theory for cell-type-specific stochastic spiking neural networks with correlated inputs</li>
+            <li>Modeling thalamo-cortical network development with spike-timing-dependent plasticity during critical periods for primary sensory cortices</li>
+            <li>Studying stochastic state transitions in spiking networks with spike resets</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2023 – Present</div>
+        <div class="what">
+          <h3>BRAIN Dynamics Lab — Johns Hopkins University</h3>
+          <p class="org">Advisors: Dr. Catherine Chu &amp; Dr. Mark Kramer</p>
+          <ul>
+            <li>Built an automated sharp-wave ripple detector for human stereo-EEG recordings, using a convolutional neural network trained on expert-marked events</li>
+            <li>Studying the relation between hippocampal sharp-wave ripple activity and memory consolidation in humans</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2023 – Present</div>
+        <div class="what">
+          <h3>Independent Research</h3>
+          <ul>
+            <li>Developing low-dimensional neural mass models as practical analytic tools for studying multi-state nonlinear systems, with application to epilepsy and neural dysfunction</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2024</div>
+        <div class="what">
+          <h3>Han Lab — Boston University</h3>
+          <p class="org">Advisor: Dr. Xue Han</p>
+          <ul>
+            <li>Developed an improved action-potential detector for in vivo voltage-imaging datasets</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2020 – 2023</div>
+        <div class="what">
+          <h3>Stacey Lab — University of Michigan</h3>
+          <p class="org">Advisor: Dr. William Stacey</p>
+          <ul>
+            <li>Used the dynamotype taxonomy to explain why seizure-aborting stimulation works inconsistently, and optimized stimulation for each seizure type (<em>J Comput Neurosci</em>, 2023)</li>
+            <li>Built a model of seizure dynamics linking excitation/inhibition imbalance to seizure onset</li>
+            <li>Contributed to a toolbox and atlas for simulating realistic synthetic seizures (<em>eNeuro</em>, 2025)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2019 – 2020</div>
+        <div class="what">
+          <h3>Levin Lab — University of Michigan</h3>
+          <p class="org">Advisor: Dr. Daniel Levin</p>
+          <ul>
+            <li>Determined properties of photomultiplier tubes for use in particle detectors</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="keep">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Mathematical</h3>
+          <dl>
+            <dt>Neural models</dt><dd>Stochastic spiking networks, neural mass models, Epileptor/dynamotype seizure models, synaptic plasticity (STDP, behavioral-timescale plasticity)</dd>
+            <dt>Nonlinear dynamics</dt><dd>Bifurcation theory, timescale separation, coarse-graining</dd>
+            <dt>Stochastic dynamics</dt><dd>SDEs, point processes, statistical field theory (path-integral methods)</dd>
+            <dt>Pure math</dt><dd>Graph theory, real analysis, functional analysis, probability theory, stochastic calculus</dd>
+            <dt>Statistics &amp; data</dt><dd>Time-series analysis, spectral estimation, GLMs, HMMs</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Computational</h3>
+          <dl>
+            <dt>Programming</dt><dd>Python, SageMath, MATLAB, Mathematica, LaTeX, Linux/Unix</dd>
+            <dt>Libraries</dt><dd>NumPy, SciPy, SymPy, Numba, Matplotlib, PyTorch</dd>
+            <dt>Packages</dt><dd>NEST, bdtoolbox, MatCont, FOOOF</dd>
+            <dt>Software engineering</dt><dd>Git/GitHub, continuous integration (GitHub Actions), automated testing (pytest)</dd>
+            <dt>AI tools</dt><dd>Agentic software development, multi-agent orchestration</dd>
+          </dl>
         </div>
       </div>
     </section>
