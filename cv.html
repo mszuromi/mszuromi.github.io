@@ -120,11 +120,15 @@
     .skills dl { margin: 0; display: grid; gap: 8px; }
     .skills dt { font-weight: 600; font-size: .92rem; }
     .skills dd { margin: 0; color: var(--muted); font-size: .9rem; }
+    .refs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 22px; }
+    .refs > div { break-inside: avoid; }
+    .refs h3 { font-family: var(--font-sans); font-size: 1.02rem; font-weight: 600; margin: 0; }
+    .refs p { color: var(--muted); font-size: .92rem; margin: 2px 0 0; }
 
     @media (max-width: 620px) {
       .entry { grid-template-columns: 1fr; gap: 4px; }
       .when { padding-top: 0; }
-      .skills { grid-template-columns: 1fr; }
+      .skills, .refs { grid-template-columns: 1fr; }
     }
 
     /* Light theme — screen only; print always stays light (below) */
@@ -424,7 +428,29 @@
 
     <section>
       <h2>References</h2>
-      <p class="statement">Available upon request.</p>
+      <div class="refs">
+        <div>
+          <h3>Dr. Gabriel Ocker</h3>
+          <p>Assistant Professor, Mathematics &amp; Statistics, Boston University</p>
+          <p><a href="mailto:gkocker@bu.edu">gkocker@bu.edu</a></p>
+        </div>
+        <div>
+          <h3>Dr. Mark Kramer</h3>
+          <p>Professor, Applied Mathematics &amp; Statistics, Johns Hopkins University</p>
+          <p><a href="mailto:mkramer@jhu.edu">mkramer@jhu.edu</a></p>
+        </div>
+        <div>
+          <h3>Dr. Catherine Chu</h3>
+          <p>Director of Pediatric Neurology, Johns Hopkins Department of Neurology</p>
+          <p>Vice President of Child Neurology, Kennedy Krieger Institute</p>
+          <p><a href="mailto:cjchu@jhu.edu">cjchu@jhu.edu</a></p>
+        </div>
+        <div>
+          <h3>Dr. William Stacey</h3>
+          <p>Professor, Neurology &amp; Biomedical Engineering, University of Michigan</p>
+          <p><a href="mailto:wstacey@umich.edu">wstacey@umich.edu</a></p>
+        </div>
+      </div>
     </section>
   </article>
   <script>(function(){var b=document.getElementById('cv-theme');if(b)b.addEventListener('click',function(){var n=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script>
